@@ -1,0 +1,68 @@
+.home-container {
+  min-height: calc(100vh - 70px);
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.home-content {
+  width: 90%;
+  max-width: 1140px;
+  margin: auto;
+}
+
+.home-heading {
+  color: #ffffff;
+  font-family: Roboto, sans-serif;
+  font-size: 48px;
+  line-height: 1.2;
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.home-description {
+  color: #ffffff;
+  font-family: Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.shop-now-button {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 13px 25px;
+  font-family: Roboto, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 767px) {
+  .home-container {
+    min-height: calc(100vh - 70px);
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+    background-position: center;
+  }
+
+  .home-content {
+    width: 90%;
+    align-self: flex-start;
+    padding-top: 50px;
+  }
+
+  .home-heading {
+    font-size: 34px;
+    max-width: 350px;
+  }
+
+  .home-description {
+    font-size: 16px;
+    max-width: 350px;
+  }
+}

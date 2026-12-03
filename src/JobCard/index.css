@@ -1,0 +1,138 @@
+.link-item {
+  text-decoration: none;
+  display: block;
+}
+
+.job-item {
+  background-color: #272727;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 20px;
+  list-style-type: none;
+}
+
+.logo-title-location-container {
+  width: 100%;
+}
+
+.logo-title-container {
+  display: flex;
+  align-items: center;
+}
+
+.company-logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  margin-right: 15px;
+}
+
+.title-rating-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.title-heading {
+  color: #ffffff;
+  font-family: Roboto, sans-serif;
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+}
+
+.rating-icon {
+  color: #fbbf24;
+  margin-right: 5px;
+}
+
+.rating-heading {
+  color: #ffffff;
+  font-family: Roboto, sans-serif;
+  margin: 0;
+}
+
+.location-package-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.location-employee-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.location-container,
+.employee-type-container {
+  display: flex;
+  align-items: center;
+}
+
+.location-icon,
+.brief-case-icon {
+  color: #ffffff;
+  margin-right: 6px;
+}
+
+.location-heading,
+.employee-type-heading {
+  color: #cbd5e1;
+  font-family: Roboto, sans-serif;
+  font-size: 14px;
+  margin: 0;
+}
+
+.package-heading {
+  color: #ffffff;
+  font-family: Roboto, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.line {
+  border: none;
+  border-top: 1px solid #475569;
+  margin: 25px 0;
+}
+
+.description-heading {
+  color: #ffffff;
+  font-family: Roboto, sans-serif;
+  font-size: 18px;
+}
+
+.description-text {
+  color: #cbd5e1;
+  font-family: Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 575px) {
+  .job-item {
+    padding: 18px;
+  }
+
+  .title-heading {
+    font-size: 17px;
+  }
+
+  .location-package-container {
+    align-items: flex-start;
+  }
+
+  .location-employee-container {
+    gap: 10px;
+  }
+
+  .location-heading,
+  .employee-type-heading {
+    font-size: 12px;
+  }
+}
